@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "_note": "FICTIONAL SAMPLE DATA for mock mode. Not real transactions.",
+  "generated_at": "2026-12-13T07:30:00-05:00",
+  "items": [
+    { "review_id": "0a1b2c3d4e5f", "date": "2026-12-11", "description": "VENMO *SAMPLE PERSON", "amount": -40.00, "reason": "UNCATEGORIZED", "suggested_pattern": "VENMO" },
+    { "review_id": "1b2c3d4e5f60", "date": "2026-12-10", "description": "DEMO MARKETPLACE ORDER 1234", "amount": -27.49, "reason": "UNCATEGORIZED", "suggested_pattern": "DEMO MARKETPLACE" },
+    { "review_id": "2c3d4e5f6071", "date": "2026-12-07", "description": "EXAMPLE HARDWARE STORE", "amount": -103.18, "reason": "AMBIGUOUS", "suggested_pattern": "EXAMPLE HARDWARE" },
+    { "review_id": "3d4e5f607182", "date": "2026-12-06", "description": "ZELLE FROM SAMPLE FRIEND", "amount": 25.00, "reason": "UNCATEGORIZED", "suggested_pattern": "ZELLE FROM" }
+  ]
+}

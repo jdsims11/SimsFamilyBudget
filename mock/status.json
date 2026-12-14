@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "_note": "FICTIONAL SAMPLE DATA for mock mode. Not real transactions.",
+  "generated_at": "2026-12-13T07:30:00-05:00",
+  "month": "2026-12",
+  "income": { "budget": 7200.00, "actual": 6950.00 },
+  "totals": { "budget": 6700.00, "spent": 4888.81 },
+  "categories": [
+    { "name": "Groceries", "group": "Food & Dining", "type": "expense", "budget": 900.00, "spent": 612.40, "remaining": 287.60 },
+    { "name": "Dining Out", "group": "Food & Dining", "type": "expense", "budget": 300.00, "spent": 342.75, "remaining": -42.75 },
+    { "name": "Housing", "group": "Housing & Utilities", "type": "expense", "budget": 2200.00, "spent": 2200.00, "remaining": 0.00 },
+    { "name": "Utilities", "group": "Housing & Utilities", "type": "expense", "budget": 350.00, "spent": 188.20, "remaining": 161.80 },
+    { "name": "Transportation", "group": "Transportation", "type": "expense", "budget": 400.00, "spent": 231.10, "remaining": 168.90 },
+    { "name": "Entertainment", "group": "Fun", "type": "expense", "budget": 150.00, "spent": 162.00, "remaining": -12.00 },
+    { "name": "Kids", "group": "Family", "type": "expense", "budget": 400.00, "spent": 163.60, "remaining": 236.40 },
+    { "name": "Health", "group": "Family", "type": "expense", "budget": 200.00, "spent": 40.00, "remaining": 160.00 },
+    { "name": "Gifts", "group": "Fun", "type": "expense", "budget": 500.00, "spent": 389.99, "remaining": 110.01 },
+    { "name": "Shopping", "group": "Shopping", "type": "expense", "budget": 300.00, "spent": 120.35, "remaining": 179.65 },
+    { "name": "Subscriptions", "group": "Housing & Utilities", "type": "expense", "budget": 80.00, "spent": 64.97, "remaining": 15.03 },
+    { "name": "Travel", "group": "Fun", "type": "expense", "budget": 500.00, "spent": 0.00, "remaining": 500.00 },
+    { "name": "Pets", "group": "Family", "type": "expense", "budget": 120.00, "spent": 73.45, "remaining": 46.55 },
+    { "name": "Emergency Fund", "group": "Savings", "type": "save", "budget": 300.00, "spent": 300.00, "remaining": 0.00 },
+    { "name": "Dina Income", "group": "Income", "type": "income", "budget": 0.00, "spent": 3475.00, "remaining": 0.00 },
+    { "name": "Justin Income", "group": "Income", "type": "income", "budget": 0.00, "spent": 3475.00, "remaining": 0.00 }
+  ],
+  "valid_categories": [
+    "Groceries", "Dining Out", "Housing", "Utilities", "Transportation", "Entertainment",
+    "Kids", "Health", "Gifts", "Shopping", "Subscriptions", "Travel", "Pets",
+    "Emergency Fund", "Dina Income", "Justin Income"
+  ],
+  "recent_transactions": [
+    { "date": "2026-12-12", "description": "SAMPLE GROCER #001", "amount": -84.12, "category": "Groceries", "source": "chase" },
+    { "date": "2026-12-12", "description": "EXAMPLE PIZZA CO", "amount": -36.50, "category": "Dining Out", "source": "chase", "matched": true },
+    { "date": "2026-12-11", "description": "DEMO STREAMING SVC", "amount": -15.99, "category": "Subscriptions", "source": "chase" },
+    { "date": "2026-12-10", "description": "FICTIONAL FUEL STOP", "amount": -48.30, "category": "Transportation", "source": "chase" },
+    { "date": "2026-12-10", "description": "Bake sale (sample)", "amount": -12.00, "category": "Kids", "source": "phone" },
+    { "date": "2026-12-10", "description": "SAMPLE TOY SHOP", "amount": -62.75, "category": "Gifts", "source": "chase", "matched": true },
+    { "date": "2026-12-09", "description": "PRETEND PET SUPPLY", "amount": -41.20, "category": "Pets", "source": "bank" },
+    { "date": "2026-12-08", "description": "DEMO MOVIE HOUSE", "amount": -54.00, "category": "Entertainment", "source": "chase" },
+    { "date": "2026-12-05", "description": "ACME EMPLOYER PAYROLL (SAMPLE)", "amount": 3475.00, "category": "Justin Income", "source": "bank" },
+    { "date": "2026-12-05", "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)", "amount": 3475.00, "category": "Dina Income", "source": "bank" },
+    { "date": "2026-12-04", "description": "SAMPLE POWER & LIGHT", "amount": -112.40, "category": "Utilities", "source": "bank" },
+    { "date": "2026-12-03", "description": "EXAMPLE CAFE", "amount": -18.25, "category": "Dining Out", "source": "chase" },
+    { "date": "2026-12-01", "description": "School book fair (sample)", "amount": -18.00, "category": "Kids", "source": "phone" },
+    { "date": "2026-12-01", "description": "PLACEHOLDER PROPERTY MGMT", "amount": -2200.00, "category": "Housing", "source": "bank" },
+    { "date": "2026-12-01", "description": "TRANSFER TO SAVINGS (SAMPLE)", "amount": -300.00, "category": "Emergency Fund", "source": "bank" },
+    { "date": "2026-11-28", "description": "SAMPLE GROCER #001", "amount": -127.66, "category": "Groceries", "source": "chase" }
+  ],
+  "unmatched_card_entries": [
+    { "id": "00000000-0000-4000-8000-00000000b00c", "date": "2026-12-01", "description": "School book fair (sample)",
+      "amount": -18.00, "category": "Kids", "added_by": "Justin", "days_waiting": 12 }
+  ],
+  "pending": { "entries": 0, "review_decisions": 0, "csv": 0 },
+  "last_bridge_run": { "at": "2026-12-13T07:30:00-05:00", "ok": true, "message": "Sample run: added 2 entries, 2 matched to card transactions" }
+}

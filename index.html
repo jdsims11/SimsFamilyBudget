@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Family Budget</title>
+  <meta name="description" content="Family budget companion: quick-add, status, review queue, CSV upload.">
+  <meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Budget">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <h1 id="view-title">Budget</h1>
+    <div class="topbar-right">
+      <span id="mock-pill" class="pill pill-mock" hidden>Demo data</span>
+      <span id="net-pill" class="pill pill-off" hidden>Offline</span>
+      <button id="outbox-badge" class="badge-btn" type="button" hidden aria-label="Items waiting to upload">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.9-9.9A6 6 0 0 1 17.7 9 4.5 4.5 0 0 1 17.5 18H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 15V10m0 0-2.5 2.5M12 10l2.5 2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span id="outbox-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" role="status" hidden></div>
+
+  <main id="main" tabindex="-1">
+    <!-- 1. HOME / STATUS -->
+    <section id="view-home" class="view" data-title="Budget" aria-labelledby="view-title">
+      <div id="ptr" class="ptr" aria-hidden="true"><span class="ptr-spin"></span><span id="ptr-text">Pull to refresh</span></div>
+      <div class="row-between">
+        <div>
+          <p class="eyebrow" id="home-month">—</p>
+          <p class="muted small">Updated <span id="home-updated">never</span></p>
+        </div>
+        <button id="refresh-btn" class="btn btn-secondary btn-icon" type="button" aria-label="Refresh">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div id="home-empty" class="card empty" hidden>
+        <p>No budget data yet.</p>
+        <p class="muted small" id="home-empty-detail">Sign in and refresh, or wait for the PC to publish status.json.</p>
+      </div>
+
+      <div id="home-content">
+        <div class="kpis">
+          <div class="card kpi">
+            <p class="kpi-label">Spent</p>
+            <p class="kpi-value" id="kpi-spent">—</p>
+            <p class="kpi-sub" id="kpi-spent-sub">of —</p>
+            <div class="bar" role="img" id="kpi-spent-bar-wrap"><span id="kpi-spent-bar"></span></div>
+          </div>
+          <div class="card kpi">
+            <p class="kpi-label">Income</p>
+            <p class="kpi-value" id="kpi-income">—</p>
+            <p class="kpi-sub" id="kpi-income-sub">of —</p>
+            <div class="bar bar-income" role="img" id="kpi-income-bar-wrap"><span id="kpi-income-bar"></span></div>
+          </div>
+        </div>
+
+        <div class="card status-card">
+          <div class="status-line">
+            <span id="bridge-dot" class="dot"></span>
+            <div>
+              <p class="small"><strong>Last PC sync:</strong> <span id="bridge-at">—</span></p>
+              <p class="small muted" id="bridge-msg"></p>
+            </div>
+          </div>
+          <p class="small" id="pending-line"></p>
+        </div>
+
+        <section id="unmatched-section" class="card unmatched-card" aria-labelledby="unmatched-h" hidden>
+          <h2 class="card-h" id="unmatched-h">Not found on a statement yet</h2>
+          <p class="small muted">Phone card entries with no matching statement transaction after 10 days. Check the amount, or upload the latest CSV.</p>
+          <ul id="unmatched-list" class="tx-list"></ul>
+        </section>
+
+        <h2 class="section-h">Categories <span class="muted small">by % used</span></h2>
+        <ul id="cat-list" class="cat-list"></ul>
+
+        <h2 class="section-h">Recent transactions</h2>
+        <ul id="tx-list" class="tx-list"></ul>
+        <button id="tx-more" class="btn btn-ghost btn-block" type="button" hidden>Show all</button>
+      </div>
+    </section>
+
+    <!-- 2. ADD -->
+    <section id="view-add" class="view" data-title="Add entry" hidden>
+      <form id="add-form" class="card form" novalidate>
+        <div class="seg" role="radiogroup" aria-label="Entry type">
+          <label class="seg-opt"><input type="radio" name="kind" value="expense" checked><span>Expense</span></label>
+          <label class="seg-opt"><input type="radio" name="kind" value="income"><span>Income</span></label>
+        </div>
+
+        <div class="field">
+          <span class="field-label" id="pay-label">Paid with</span>
+          <div class="seg seg-small" role="radiogroup" aria-labelledby="pay-label" aria-describedby="pay-help">
+            <label class="seg-opt"><input type="radio" name="payment" value="card" checked><span>Card / bank</span></label>
+            <label class="seg-opt"><input type="radio" name="payment" value="cash"><span>Cash</span></label>
+          </div>
+          <span class="small muted" id="pay-help"></span>
+        </div>
+
+        <label class="field amount-field">
+          <span class="field-label">Amount</span>
+          <span class="amount-wrap"><span class="amount-sign" id="amount-sign" aria-hidden="true">−$</span>
+            <input id="add-amount" name="amount" type="text" inputmode="decimal" autocomplete="off" placeholder="0.00" required aria-describedby="amount-err"></span>
+          <span class="field-err" id="amount-err" role="alert"></span>
+        </label>
+
+        <div class="field">
+          <label class="field-label" for="add-category">Category</label>
+          <div id="add-recent" class="chips" aria-label="Recently used categories"></div>
+          <select id="add-category" name="category" required aria-describedby="cat-err"></select>
+          <span class="field-err" id="cat-err" role="alert"></span>
+        </div>
+
+        <label class="field">
+          <span class="field-label">Description</span>
+          <input id="add-desc" name="description" type="text" maxlength="200" autocomplete="off" placeholder="e.g. Farmers market" required aria-describedby="desc-err">
+          <span class="field-err" id="desc-err" role="alert"></span>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Note <span class="muted">(optional)</span></span>
+          <input id="add-note" name="note" type="text" maxlength="200" autocomplete="off" placeholder="e.g. birthday present">
+        </label>
+
+        <label class="field">
+          <span class="field-label">Date</span>
+          <input id="add-date" name="date" type="date" required aria-describedby="date-err">
+          <span class="field-err" id="date-err" role="alert"></span>
+        </label>
+
+        <button class="btn btn-primary btn-big" type="submit" id="add-save">Save entry</button>
+      </form>
+    </section>
+
+    <!-- 3. REVIEW -->
+    <section id="view-review" class="view" data-title="Review" hidden>
+      <p class="muted small" id="review-sub">Pick a category for transactions the PC couldn't sort.</p>
+      <ul id="review-list" class="review-list"></ul>
+      <div id="review-empty" class="card empty" hidden>
+        <p><strong>All caught up.</strong></p>
+        <p class="muted small">Nothing waiting for review.</p>
+      </div>
+      <p class="muted small" id="review-hidden-note" hidden></p>
+    </section>
+
+    <!-- 4. UPLOAD -->
+    <section id="view-upload" class="view" data-title="Upload CSV" hidden>
+      <div class="card">
+        <p class="small">Upload a bank or credit card export (.csv). The PC will categorize and import it the next time it syncs.</p>
+        <label class="btn btn-secondary btn-block file-btn">
+          <input id="csv-input" type="file" accept=".csv,text/csv" multiple>
+          <span>Choose CSV file(s)</span>
+        </label>
+        <ul id="csv-list" class="file-list"></ul>
+        <button id="csv-upload" class="btn btn-primary btn-big" type="button" disabled>Upload</button>
+      </div>
+      <h2 class="section-h">Uploaded from this phone</h2>
+      <ul id="csv-history" class="file-list"></ul>
+      <p class="muted small" id="csv-history-empty">Nothing yet.</p>
+    </section>
+
+    <!-- 5. SETTINGS -->
+    <section id="view-settings" class="view" data-title="Settings" hidden>
+      <div class="card">
+        <h2 class="card-h">Who's using this phone?</h2>
+        <div class="seg" role="radiogroup" aria-label="Who are you" id="who-seg"></div>
+      </div>
+
+      <div class="card" id="account-card">
+        <h2 class="card-h">Microsoft account</h2>
+        <p class="small" id="account-line">—</p>
+        <div class="btn-row">
+          <button id="signin-btn" class="btn btn-primary" type="button" hidden>Sign in</button>
+          <button id="signout-btn" class="btn btn-secondary" type="button" hidden>Sign out</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-h">Waiting to upload</h2>
+        <p class="small muted" id="outbox-summary">Nothing waiting.</p>
+        <ul id="outbox-list" class="file-list"></ul>
+        <button id="outbox-retry" class="btn btn-secondary btn-block" type="button" hidden>Retry now</button>
+      </div>
+
+      <div class="card">
+        <h2 class="card-h">Demo / mock mode</h2>
+        <label class="switch-row">
+          <span><span class="switch-title">Use sample data (no sign-in)</span><br><span class="small muted" id="mock-note"></span></span>
+          <input type="checkbox" id="mock-toggle" class="switch" role="switch">
+        </label>
+        <div id="mock-tools" hidden>
+          <label class="switch-row">
+            <span><span class="switch-title">Simulate offline</span><br><span class="small muted">Uploads queue up until you turn this off.</span></span>
+            <input type="checkbox" id="offline-toggle" class="switch" role="switch">
+          </label>
+          <div class="btn-row">
+            <button id="mock-bridge" class="btn btn-secondary" type="button">Simulate PC sync</button>
+            <button id="mock-reset" class="btn btn-ghost" type="button">Reset sample data</button>
+          </div>
+          <details class="small">
+            <summary>Fake drive inbox</summary>
+            <ul id="mock-files" class="mono-list"></ul>
+          </details>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-h">About</h2>
+        <p class="small">Family Budget phone app v<span id="app-version"></span></p>
+        <p class="small muted">Data comes from the PC workbook via OneDrive. This app never edits the workbook directly.</p>
+        <button id="clear-cache" class="btn btn-ghost" type="button">Clear saved data on this phone</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#home" class="tab" data-view="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Status</span>
+    </a>
+    <a href="#add" class="tab" data-view="add">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Add</span>
+    </a>
+    <a href="#review" class="tab" data-view="review">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m3.5 6 1.2 1.2L7 5m-3.5 7 1.2 1.2L7 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="18" r="1.5" fill="currentColor"/></svg>
+      <span>Review</span><span class="tab-badge" id="review-badge" hidden></span>
+    </a>
+    <a href="#upload" class="tab" data-view="upload">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L7.5 8.5M12 4l4.5 4.5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Upload</span>
+    </a>
+    <a href="#settings" class="tab" data-view="settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Settings</span>
+    </a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- First launch: who are you? -->
+  <dialog id="who-dialog" class="sheet" aria-labelledby="who-title">
+    <h2 id="who-title">Who's using this phone?</h2>
+    <p class="muted small">Entries you add are tagged with your name. You can change this later in Settings.</p>
+    <div class="btn-col" id="who-buttons"></div>
+  </dialog>
+
+  <!-- Review decision -->
+  <dialog id="review-dialog" class="sheet" aria-labelledby="rd-title">
+    <form id="review-form" method="dialog" novalidate>
+      <h2 id="rd-title">Categorize</h2>
+      <div class="rd-tx">
+        <p class="rd-desc" id="rd-desc"></p>
+        <p class="small muted"><span id="rd-date"></span> · <span id="rd-amount"></span> · <span id="rd-reason"></span></p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="rd-category">Category</label>
+        <div id="rd-recent" class="chips" aria-label="Recently used categories"></div>
+        <select id="rd-category" required aria-describedby="rd-cat-err"></select>
+        <span class="field-err" id="rd-cat-err" role="alert"></span>
+      </div>
+      <label class="switch-row">
+        <span><span class="switch-title">Just this once</span><br><span class="small muted">Don't create a rule for future transactions.</span></span>
+        <input type="checkbox" id="rd-once" class="switch" role="switch">
+      </label>
+      <label class="field" id="rd-pattern-field">
+        <span class="field-label">Rule pattern</span>
+        <input id="rd-pattern" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80" aria-describedby="rd-pattern-help">
+        <span class="small muted" id="rd-pattern-help">Future transactions whose description contains this text get the same category.</span>
+      </label>
+      <div class="btn-row btn-row-end">
+        <button type="button" class="btn btn-ghost" id="rd-cancel">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="rd-submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
