@@ -1,0 +1,6904 @@
+{
+ "schema_version": 1,
+ "_note": "FICTIONAL SAMPLE DATA for mock mode. Not real transactions.",
+ "generated_at": "2026-12-13T07:30:00-05:00",
+ "year": 2026,
+ "current_month": "2026-12",
+ "months": [
+  {
+   "month": "2026-01",
+   "income": {
+    "budget": 7200.0,
+    "actual": 6950.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5496.96
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 885.02
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 370.47
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 418.49
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 409.33
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 188.81
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 182.85
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 60.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 50.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 216.66
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 150.36
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 4123.2
+    },
+    {
+     "name": "Wants",
+     "amount": 890.91
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 182.85
+    }
+   ]
+  },
+  {
+   "month": "2026-02",
+   "income": {
+    "budget": 7200.0,
+    "actual": 7360.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5448.73
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 834.41
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 329.15
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 440.48
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 416.81
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 103.14
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 144.28
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 80.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 200.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 198.44
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 137.05
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3885.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 4108.75
+    },
+    {
+     "name": "Wants",
+     "amount": 895.7
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 144.28
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "income": {
+    "budget": 7200.0,
+    "actual": 7360.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5898.03
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 931.49
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 313.06
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 347.76
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 328.03
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 102.88
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 255.22
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 20.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 50.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 222.84
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 600.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 161.78
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3885.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 3989.06
+    },
+    {
+     "name": "Wants",
+     "amount": 1353.75
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 255.22
+    }
+   ]
+  },
+  {
+   "month": "2026-04",
+   "income": {
+    "budget": 7200.0,
+    "actual": 6950.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5633.71
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 963.47
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 293.66
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 278.98
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 326.07
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 209.91
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 215.48
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 320.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 100.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 278.07
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 83.1
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 4171.62
+    },
+    {
+     "name": "Wants",
+     "amount": 946.61
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 215.48
+    }
+   ]
+  },
+  {
+   "month": "2026-05",
+   "income": {
+    "budget": 7200.0,
+    "actual": 6950.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5349.64
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 880.11
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 294.56
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 253.57
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 349.31
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 100.21
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 272.35
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 80.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 250.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 218.2
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 86.36
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 3849.35
+    },
+    {
+     "name": "Wants",
+     "amount": 927.94
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 272.35
+    }
+   ]
+  },
+  {
+   "month": "2026-06",
+   "income": {
+    "budget": 7200.0,
+    "actual": 7360.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5793.4
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 771.06
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 348.35
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 333.21
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 297.83
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 151.71
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 395.72
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 320.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 150.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 316.97
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 143.58
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3885.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 4065.68
+    },
+    {
+     "name": "Wants",
+     "amount": 1032.0
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 395.72
+    }
+   ]
+  },
+  {
+   "month": "2026-07",
+   "income": {
+    "budget": 7200.0,
+    "actual": 6950.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 7796.68
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 794.79
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 278.43
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 421.84
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 345.49
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 190.42
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 397.5
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 80.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 50.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 183.55
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 2400.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 89.69
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 3931.81
+    },
+    {
+     "name": "Wants",
+     "amount": 3167.37
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 397.5
+    }
+   ]
+  },
+  {
+   "month": "2026-08",
+   "income": {
+    "budget": 7200.0,
+    "actual": 6950.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 6368.55
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 844.88
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 213.99
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 415.53
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 295.95
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 209.07
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 910.27
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 320.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 100.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 328.63
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 165.26
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 4241.62
+    },
+    {
+     "name": "Wants",
+     "amount": 916.66
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 910.27
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "income": {
+    "budget": 7200.0,
+    "actual": 7200.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5626.31
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 999.84
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 284.93
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 320.33
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 305.09
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 100.07
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 645.95
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 20.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 150.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 131.02
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 104.11
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3725.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 3949.37
+    },
+    {
+     "name": "Wants",
+     "amount": 730.99
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 645.95
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "income": {
+    "budget": 7200.0,
+    "actual": 7360.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 5713.28
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 980.25
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 239.32
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 261.7
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 412.64
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 103.35
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 197.43
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 320.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 100.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 368.37
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 165.25
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3885.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 4339.84
+    },
+    {
+     "name": "Wants",
+     "amount": 876.01
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 197.43
+    }
+   ]
+  },
+  {
+   "month": "2026-11",
+   "income": {
+    "budget": 7200.0,
+    "actual": 6950.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 6126.62
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 919.23
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 312.04
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 309.77
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 308.21
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 156.53
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 223.25
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 320.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 263.74
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 148.88
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 4206.09
+    },
+    {
+     "name": "Wants",
+     "amount": 1397.28
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 223.25
+    }
+   ]
+  },
+  {
+   "month": "2026-12",
+   "income": {
+    "budget": 7200.0,
+    "actual": 6950.0
+   },
+   "totals": {
+    "budget": 6700.0,
+    "spent": 4888.81
+   },
+   "categories": [
+    {
+     "name": "Groceries",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 900.0,
+     "spent": 612.4
+    },
+    {
+     "name": "Dining Out",
+     "group": "Food & Dining",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 342.75
+    },
+    {
+     "name": "Housing",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 2200.0,
+     "spent": 2200.0
+    },
+    {
+     "name": "Utilities",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 350.0,
+     "spent": 188.2
+    },
+    {
+     "name": "Transportation",
+     "group": "Transportation",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 231.1
+    },
+    {
+     "name": "Entertainment",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 150.0,
+     "spent": 162.0
+    },
+    {
+     "name": "Kids",
+     "group": "Family",
+     "type": "expense",
+     "budget": 400.0,
+     "spent": 163.6
+    },
+    {
+     "name": "Health",
+     "group": "Family",
+     "type": "expense",
+     "budget": 200.0,
+     "spent": 40.0
+    },
+    {
+     "name": "Gifts",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 389.99
+    },
+    {
+     "name": "Shopping",
+     "group": "Shopping",
+     "type": "expense",
+     "budget": 300.0,
+     "spent": 120.35
+    },
+    {
+     "name": "Subscriptions",
+     "group": "Housing & Utilities",
+     "type": "expense",
+     "budget": 80.0,
+     "spent": 64.97
+    },
+    {
+     "name": "Travel",
+     "group": "Fun",
+     "type": "expense",
+     "budget": 500.0,
+     "spent": 0.0
+    },
+    {
+     "name": "Pets",
+     "group": "Family",
+     "type": "expense",
+     "budget": 120.0,
+     "spent": 73.45
+    },
+    {
+     "name": "Emergency Fund",
+     "group": "Savings",
+     "type": "save",
+     "budget": 300.0,
+     "spent": 300.0
+    },
+    {
+     "name": "Dina Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    },
+    {
+     "name": "Justin Income",
+     "group": "Income",
+     "type": "income",
+     "budget": 0.0,
+     "spent": 3475.0
+    }
+   ],
+   "spending_groups": [
+    {
+     "name": "Needs",
+     "amount": 3345.15
+    },
+    {
+     "name": "Wants",
+     "amount": 1080.06
+    },
+    {
+     "name": "Save",
+     "amount": 300.0
+    },
+    {
+     "name": "Tuition",
+     "amount": 163.6
+    }
+   ]
+  }
+ ],
+ "spending_group_targets": [
+  {
+   "name": "Needs",
+   "target_pct": 40
+  },
+  {
+   "name": "Wants",
+   "target_pct": 20
+  },
+  {
+   "name": "Save",
+   "target_pct": 20
+  },
+  {
+   "name": "Tuition",
+   "target_pct": 20
+  }
+ ],
+ "projections": [
+  {
+   "name": "Pets",
+   "ytd": 1508.87,
+   "projected": 1546.28,
+   "annual_budget": 1440.0,
+   "pattern": "steady"
+  },
+  {
+   "name": "Dining Out",
+   "ytd": 3620.71,
+   "projected": 3710.48,
+   "annual_budget": 3600.0,
+   "pattern": "steady"
+  },
+  {
+   "name": "Entertainment",
+   "ytd": 1778.1,
+   "projected": 1822.19,
+   "annual_budget": 1800.0,
+   "pattern": "steady"
+  },
+  {
+   "name": "Housing",
+   "ytd": 26400.0,
+   "projected": 26400.0,
+   "annual_budget": 26400.0,
+   "pattern": "fixed"
+  },
+  {
+   "name": "Emergency Fund",
+   "ytd": 3600.0,
+   "projected": 3600.0,
+   "annual_budget": 3600.0,
+   "pattern": "fixed"
+  },
+  {
+   "name": "Groceries",
+   "ytd": 10416.95,
+   "projected": 10675.22,
+   "annual_budget": 10800.0,
+   "pattern": "steady"
+  },
+  {
+   "name": "Utilities",
+   "ytd": 3989.86,
+   "projected": 4088.78,
+   "annual_budget": 4200.0,
+   "pattern": "seasonal"
+  },
+  {
+   "name": "Transportation",
+   "ytd": 4025.86,
+   "projected": 4125.67,
+   "annual_budget": 4800.0,
+   "pattern": "steady"
+  },
+  {
+   "name": "Kids",
+   "ytd": 4003.9,
+   "projected": 4103.17,
+   "annual_budget": 4800.0,
+   "pattern": "seasonal"
+  },
+  {
+   "name": "Health",
+   "ytd": 1980.0,
+   "projected": 1980.0,
+   "annual_budget": 2400.0,
+   "pattern": "lumpy"
+  },
+  {
+   "name": "Subscriptions",
+   "ytd": 779.64,
+   "projected": 779.64,
+   "annual_budget": 960.0,
+   "pattern": "fixed"
+  },
+  {
+   "name": "Shopping",
+   "ytd": 2846.84,
+   "projected": 2917.42,
+   "annual_budget": 3600.0,
+   "pattern": "steady"
+  },
+  {
+   "name": "Travel",
+   "ytd": 3300.0,
+   "projected": 3300.0,
+   "annual_budget": 6000.0,
+   "pattern": "lumpy"
+  },
+  {
+   "name": "Gifts",
+   "ytd": 1889.99,
+   "projected": 1889.99,
+   "annual_budget": 6000.0,
+   "pattern": "lumpy"
+  }
+ ],
+ "subscriptions": [
+  {
+   "merchant": "DEMO STREAMING SVC",
+   "category": "Subscriptions",
+   "monthly_amount": 15.99,
+   "months_seen": 12
+  },
+  {
+   "merchant": "SAMPLE MUSIC CO",
+   "category": "Subscriptions",
+   "monthly_amount": 10.99,
+   "months_seen": 12
+  },
+  {
+   "merchant": "PRETEND CLOUD STORAGE",
+   "category": "Subscriptions",
+   "monthly_amount": 2.99,
+   "months_seen": 12
+  },
+  {
+   "merchant": "DEMO GYM CLUB",
+   "category": "Subscriptions",
+   "monthly_amount": 35.0,
+   "months_seen": 12
+  }
+ ],
+ "small_charges": [
+  {
+   "merchant": "EXAMPLE CAFE",
+   "category": "Dining Out",
+   "visits": 52,
+   "total": 1106.82,
+   "annualized": 1134.26
+  },
+  {
+   "merchant": "DEMO VENDING CO",
+   "category": "Dining Out",
+   "visits": 48,
+   "total": 96.0,
+   "annualized": 98.38
+  },
+  {
+   "merchant": "SAMPLE PARKING METER",
+   "category": "Transportation",
+   "visits": 37,
+   "total": 111.0,
+   "annualized": 113.75
+  }
+ ],
+ "transactions": [
+  {
+   "date": "2026-12-13",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -114.32,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-12",
+   "description": "SAMPLE GROCER #001",
+   "amount": -84.12,
+   "category": "Groceries",
+   "source": "chase",
+   "group": "Food & Dining",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-12",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -36.5,
+   "category": "Dining Out",
+   "source": "chase",
+   "group": "Food & Dining",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-12",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -89.12,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-12",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -32.25,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-11",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "source": "chase",
+   "group": "Housing & Utilities",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-11",
+   "description": "DEMO FRESH MARKET",
+   "amount": -170.78,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-10",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -48.3,
+   "category": "Transportation",
+   "source": "chase",
+   "group": "Transportation",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-10",
+   "description": "Bake sale (sample)",
+   "amount": -12.0,
+   "category": "Kids",
+   "source": "phone",
+   "group": "Family",
+   "matched": false,
+   "memo": "Phone (Justin)"
+  },
+  {
+   "date": "2026-12-10",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -62.75,
+   "category": "Gifts",
+   "source": "chase",
+   "group": "Fun",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-10",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -108.0,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-09",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -41.2,
+   "category": "Pets",
+   "source": "bank",
+   "group": "Family",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-09",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -120.35,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-08",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -54.0,
+   "category": "Entertainment",
+   "source": "chase",
+   "group": "Fun",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-08",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -75.8,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-08",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-07",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -125.33,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-07",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -48.35,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-07",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -93.68,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-06",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "source": "bank",
+   "group": "Income",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Dina Income",
+   "source": "bank",
+   "group": "Income",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-05",
+   "description": "SAMPLE GROCER #001",
+   "amount": -124.93,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-04",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -112.4,
+   "category": "Utilities",
+   "source": "bank",
+   "group": "Housing & Utilities",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-03",
+   "description": "EXAMPLE CAFE",
+   "amount": -18.25,
+   "category": "Dining Out",
+   "source": "chase",
+   "group": "Food & Dining",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-03",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-02",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -327.24,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-01",
+   "description": "School book fair (sample)",
+   "amount": -18.0,
+   "category": "Kids",
+   "source": "phone",
+   "group": "Family",
+   "matched": false,
+   "memo": "Phone (Justin)"
+  },
+  {
+   "date": "2026-12-01",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "source": "bank",
+   "group": "Housing & Utilities",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-01",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "source": "bank",
+   "group": "Savings",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-01",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -232.57,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-01",
+   "description": "DEMO SOCCER LEAGUE",
+   "amount": -133.6,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-12-01",
+   "description": "SAMPLE DENTAL",
+   "amount": -40.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-29",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -92.87,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-29",
+   "description": "DEMO SOCCER LEAGUE",
+   "amount": -63.95,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-29",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-28",
+   "description": "SAMPLE GROCER #001",
+   "amount": -117.47,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-27",
+   "description": "SAMPLE GROCER #001",
+   "amount": -122.65,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-27",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -63.14,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-27",
+   "description": "SAMPLE DENTAL",
+   "amount": -320.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-25",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -71.96,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-24",
+   "description": "EXAMPLE CAFE",
+   "amount": -66.77,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-24",
+   "description": "SAMPLE BOWLING",
+   "amount": -52.17,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-23",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -57.39,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-22",
+   "description": "SAMPLE GROCER #001",
+   "amount": -175.6,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-22",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -87.34,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-20",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -65.39,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-18",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -122.05,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-18",
+   "description": "SAMPLE LAKESIDE INN",
+   "amount": -166.65,
+   "category": "Travel",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-14",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-14",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -69.38,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-13",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -69.34,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-13",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-13",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -79.5,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-12",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -46.97,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-10",
+   "description": "DEMO TACO STAND",
+   "amount": -43.46,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-10",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-09",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -120.05,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-09",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -39.79,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-09",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -67.55,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-09",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -82.86,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-09",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-08",
+   "description": "SAMPLE GROCER #001",
+   "amount": -82.47,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-08",
+   "description": "EXAMPLE CAFE",
+   "amount": -40.67,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-08",
+   "description": "DEMO WATER DEPT",
+   "amount": -78.36,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-08",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -80.17,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-08",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -118.06,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-07",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-06",
+   "description": "EXAMPLE CAFE",
+   "amount": -53.8,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-05",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -76.97,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-05",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -145.68,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-03",
+   "description": "DEMO FRESH MARKET",
+   "amount": -178.94,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-03",
+   "description": "SAMPLE LAKESIDE INN",
+   "amount": -133.35,
+   "category": "Travel",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-02",
+   "description": "DEMO WATER DEPT",
+   "amount": -166.02,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-11-02",
+   "description": "DEMO BOOKSELLER",
+   "amount": -142.86,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-30",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -22.1,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-28",
+   "description": "EXAMPLE CAFE",
+   "amount": -30.59,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-28",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -43.47,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-26",
+   "description": "DEMO FRESH MARKET",
+   "amount": -170.25,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-26",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -48.45,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-26",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -64.87,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-26",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -153.19,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-25",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -121.1,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-25",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -121.56,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-24",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-24",
+   "description": "DEMO WATER DEPT",
+   "amount": -107.82,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-24",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -42.15,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-21",
+   "description": "EXAMPLE CAFE",
+   "amount": -27.52,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-21",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -215.18,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-20",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -110.41,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-19",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -172.73,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-19",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -100.46,
+   "category": "Pets",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-18",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -54.78,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-17",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -140.3,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-15",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -121.68,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-15",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -24.22,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-15",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-14",
+   "description": "SAMPLE GROCER #001",
+   "amount": -108.04,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-13",
+   "description": "PRETEND PHARMACY",
+   "amount": -320.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-10",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -40.72,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-10",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-09",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-09",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -64.79,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-08",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -48.3,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-06",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-05",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -35.75,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3885.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-04",
+   "description": "DEMO FRESH MARKET",
+   "amount": -99.27,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-04",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -39.54,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-03",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -54.57,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-02",
+   "description": "SAMPLE GROCER #001",
+   "amount": -120.01,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-02",
+   "description": "DEMO FRESH MARKET",
+   "amount": -169.65,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-01",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -46.17,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-01",
+   "description": "SAMPLE BOWLING",
+   "amount": -30.68,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-01",
+   "description": "DEMO SOCCER LEAGUE",
+   "amount": -77.99,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-10-01",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-30",
+   "description": "SAMPLE GROCER #001",
+   "amount": -195.84,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-30",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -89.74,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-30",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -132.21,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-28",
+   "description": "DEMO FRESH MARKET",
+   "amount": -127.76,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-28",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -62.18,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-27",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -29.51,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-25",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -24.71,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-25",
+   "description": "SAMPLE DENTAL",
+   "amount": -20.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-24",
+   "description": "DEMO WATER DEPT",
+   "amount": -60.03,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-22",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-21",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -47.16,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-20",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-20",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -130.94,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-20",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -274.84,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-20",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-18",
+   "description": "SAMPLE GROCER #001",
+   "amount": -123.66,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-18",
+   "description": "DEMO TACO STAND",
+   "amount": -65.73,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-18",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -61.83,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-17",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -186.47,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-17",
+   "description": "DEMO FRESH MARKET",
+   "amount": -85.54,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-17",
+   "description": "EXAMPLE CAFE",
+   "amount": -31.58,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-15",
+   "description": "DEMO TACO STAND",
+   "amount": -54.3,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-15",
+   "description": "DEMO BOOKSELLER",
+   "amount": -52.11,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-15",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -38.86,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-14",
+   "description": "DEMO FRESH MARKET",
+   "amount": -198.65,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-14",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -65.25,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-12",
+   "description": "DEMO SOCCER LEAGUE",
+   "amount": -238.9,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-12",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -68.84,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-11",
+   "description": "DEMO TACO STAND",
+   "amount": -43.08,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-11",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -72.56,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-10",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -81.92,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-08",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -40.38,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-08",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-05",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -49.86,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-05",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -80.96,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-05",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -45.85,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3725.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-04",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -50.73,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-04",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-02",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-09-01",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -129.36,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-30",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -107.32,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-30",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -91.14,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-28",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -83.6,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-26",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -176.17,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-26",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -124.91,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-25",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -33.36,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-25",
+   "description": "DEMO SOCCER LEAGUE",
+   "amount": -306.04,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-24",
+   "description": "DEMO FRESH MARKET",
+   "amount": -68.66,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-24",
+   "description": "SAMPLE GROCER #001",
+   "amount": -147.72,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-24",
+   "description": "DEMO TACO STAND",
+   "amount": -39.26,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-24",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -53.51,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-23",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -33.01,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-21",
+   "description": "DEMO TACO STAND",
+   "amount": -37.05,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-21",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-20",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -164.46,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-19",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -236.62,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-18",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -77.08,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-18",
+   "description": "PRETEND PHARMACY",
+   "amount": -320.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-15",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -30.29,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-14",
+   "description": "DEMO FRESH MARKET",
+   "amount": -115.46,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-13",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -22.82,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-13",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-12",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -39.32,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-12",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-11",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -137.78,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-10",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -94.68,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-09",
+   "description": "SAMPLE GROCER #001",
+   "amount": -99.58,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-09",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-09",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -81.66,
+   "category": "Pets",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-08",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -112.38,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-08",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -367.61,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-06",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -40.85,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-05",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -87.72,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-04",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -47.4,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-03",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -190.85,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-02",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -156.39,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-02",
+   "description": "DEMO BOOKSELLER",
+   "amount": -36.7,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-02",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-01",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -42.18,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-08-01",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-30",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -21.0,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-27",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -96.0,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-27",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-26",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -65.3,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-26",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -120.7,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-26",
+   "description": "SAMPLE BOWLING",
+   "amount": -35.22,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-25",
+   "description": "DEMO FRESH MARKET",
+   "amount": -161.1,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-25",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -96.02,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-22",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -75.66,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-21",
+   "description": "DEMO TACO STAND",
+   "amount": -31.65,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-21",
+   "description": "FICTIONAL AIRLINE",
+   "amount": -1024.11,
+   "category": "Travel",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-20",
+   "description": "EXAMPLE CAFE",
+   "amount": -74.87,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-20",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -119.28,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-18",
+   "description": "DEMO FRESH MARKET",
+   "amount": -149.97,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-18",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -50.21,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-18",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -107.89,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-17",
+   "description": "SAMPLE GROCER #001",
+   "amount": -125.28,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-17",
+   "description": "SAMPLE DENTAL",
+   "amount": -80.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-16",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -42.44,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-14",
+   "description": "DEMO FRESH MARKET",
+   "amount": -86.75,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-14",
+   "description": "DEMO FRESH MARKET",
+   "amount": -75.33,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-14",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -113.86,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-14",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -66.26,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-14",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -11.72,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-14",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -47.25,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-13",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-12",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -29.3,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-12",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -79.94,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-11",
+   "description": "EXAMPLE CAFE",
+   "amount": -27.1,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-11",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-10",
+   "description": "DEMO BOOKSELLER",
+   "amount": -17.28,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-09",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -194.07,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-08",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -82.99,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-08",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-07",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-07",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -131.77,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-06",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-05",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -72.21,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-05",
+   "description": "SAMPLE LAKESIDE INN",
+   "amount": -1375.89,
+   "category": "Travel",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-04",
+   "description": "SAMPLE GROCER #001",
+   "amount": -82.5,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-04",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -78.59,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-07-01",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -182.2,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-30",
+   "description": "SAMPLE GROCER #001",
+   "amount": -137.88,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-30",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -146.05,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-30",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -46.77,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-28",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-25",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -94.85,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-25",
+   "description": "SAMPLE GROCER #001",
+   "amount": -116.14,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-22",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -75.89,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-20",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -140.19,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-20",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-19",
+   "description": "EXAMPLE CAFE",
+   "amount": -53.34,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-19",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -73.56,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-18",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -70.02,
+   "category": "Pets",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-17",
+   "description": "EXAMPLE CAFE",
+   "amount": -47.64,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-17",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -53.08,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-16",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-15",
+   "description": "SAMPLE GROCER #001",
+   "amount": -150.27,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-15",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -81.86,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-15",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-14",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -40.28,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-14",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -53.32,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-13",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -61.66,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-13",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -70.07,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-13",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-11",
+   "description": "PRETEND PHARMACY",
+   "amount": -320.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-11",
+   "description": "DEMO BOOKSELLER",
+   "amount": -49.91,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-10",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -177.12,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-09",
+   "description": "EXAMPLE CAFE",
+   "amount": -62.37,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-09",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -61.84,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-09",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -97.2,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-09",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -45.09,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-08",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -100.74,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-06",
+   "description": "DEMO WATER DEPT",
+   "amount": -111.27,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3885.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-04",
+   "description": "DEMO TACO STAND",
+   "amount": -41.3,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-04",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -54.8,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-04",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -222.37,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-04",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-03",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -86.87,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-02",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -58.35,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-02",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -139.85,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-06-01",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -86.48,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-31",
+   "description": "SAMPLE GROCER #001",
+   "amount": -117.51,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-31",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -77.86,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-31",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -100.0,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-30",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -30.43,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-29",
+   "description": "DEMO FRESH MARKET",
+   "amount": -118.53,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-29",
+   "description": "EXAMPLE CAFE",
+   "amount": -51.38,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-29",
+   "description": "PRETEND PHARMACY",
+   "amount": -80.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-27",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -118.2,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-26",
+   "description": "DEMO TACO STAND",
+   "amount": -34.73,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-25",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -23.15,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-25",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-24",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -102.09,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-22",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-21",
+   "description": "DEMO TACO STAND",
+   "amount": -31.39,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-21",
+   "description": "DEMO SOCCER LEAGUE",
+   "amount": -95.93,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-18",
+   "description": "EXAMPLE CAFE",
+   "amount": -46.7,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-18",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-18",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -55.93,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-17",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -85.87,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-16",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -147.1,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-16",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -71.44,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-15",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -62.1,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-14",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -93.85,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-14",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -100.57,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-13",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -143.42,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-13",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -80.49,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-13",
+   "description": "DEMO WATER DEPT",
+   "amount": -70.01,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-11",
+   "description": "DEMO BOOKSELLER",
+   "amount": -55.58,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-10",
+   "description": "DEMO FRESH MARKET",
+   "amount": -128.96,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-10",
+   "description": "DEMO WATER DEPT",
+   "amount": -103.07,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-09",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -28.62,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-08",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-07",
+   "description": "EXAMPLE CAFE",
+   "amount": -52.5,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-07",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -99.25,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-06",
+   "description": "DEMO FRESH MARKET",
+   "amount": -123.49,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-05",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-04",
+   "description": "SAMPLE GROCER #001",
+   "amount": -101.1,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-04",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-04",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -104.98,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-05-03",
+   "description": "SAMPLE BOWLING",
+   "amount": -48.44,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-29",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -75.36,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-28",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -94.94,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-28",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -86.6,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-27",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-25",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-25",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -70.3,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-24",
+   "description": "SAMPLE BOWLING",
+   "amount": -48.16,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-24",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -155.31,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-23",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -61.65,
+   "category": "Pets",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-21",
+   "description": "SAMPLE GROCER #001",
+   "amount": -162.84,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-21",
+   "description": "SAMPLE GROCER #001",
+   "amount": -107.08,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-21",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -47.28,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-19",
+   "description": "DEMO SOCCER LEAGUE",
+   "amount": -67.93,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-16",
+   "description": "SAMPLE GROCER #001",
+   "amount": -131.93,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-16",
+   "description": "EXAMPLE CAFE",
+   "amount": -38.13,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-16",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -46.34,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-14",
+   "description": "PRETEND PHARMACY",
+   "amount": -320.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-13",
+   "description": "DEMO BOOKSELLER",
+   "amount": -46.49,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-13",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -122.76,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-11",
+   "description": "DEMO TACO STAND",
+   "amount": -60.54,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-11",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -79.16,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-11",
+   "description": "SAMPLE BOWLING",
+   "amount": -88.88,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-11",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -72.87,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-10",
+   "description": "SAMPLE GROCER #001",
+   "amount": -188.65,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-10",
+   "description": "EXAMPLE CAFE",
+   "amount": -56.21,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-10",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -69.17,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-09",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-07",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-06",
+   "description": "DEMO FRESH MARKET",
+   "amount": -78.41,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-06",
+   "description": "DEMO TACO STAND",
+   "amount": -61.58,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-06",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-06",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -21.45,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-05",
+   "description": "DEMO BOOKSELLER",
+   "amount": -29.54,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-05",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-04",
+   "description": "EXAMPLE CAFE",
+   "amount": -29.92,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-03",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -183.17,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-02",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -129.52,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-01",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -111.39,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-01",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -101.21,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-04-01",
+   "description": "DEMO BOOKSELLER",
+   "amount": -23.97,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-31",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -51.76,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-30",
+   "description": "DEMO WATER DEPT",
+   "amount": -122.43,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-29",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -23.92,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-29",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -91.64,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-28",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -93.34,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-28",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -90.8,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-28",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -99.61,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-27",
+   "description": "EXAMPLE CAFE",
+   "amount": -33.96,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-27",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -132.64,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-26",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -79.84,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-25",
+   "description": "DEMO WATER DEPT",
+   "amount": -125.72,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-24",
+   "description": "SAMPLE GROCER #001",
+   "amount": -122.55,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-24",
+   "description": "DEMO FRESH MARKET",
+   "amount": -90.9,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-23",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -87.12,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-23",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -82.78,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-23",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-23",
+   "description": "FICTIONAL AIRLINE",
+   "amount": -356.42,
+   "category": "Travel",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-22",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -64.03,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-21",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -24.19,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-21",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -70.14,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-19",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -55.29,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-19",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -90.2,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-18",
+   "description": "SAMPLE BOWLING",
+   "amount": -47.72,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-17",
+   "description": "EXAMPLE CAFE",
+   "amount": -41.66,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-16",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-15",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -30.97,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-14",
+   "description": "DEMO FRESH MARKET",
+   "amount": -234.3,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-13",
+   "description": "DEMO FRESH MARKET",
+   "amount": -198.63,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-12",
+   "description": "DEMO TACO STAND",
+   "amount": -66.36,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-12",
+   "description": "FICTIONAL AIRLINE",
+   "amount": -243.58,
+   "category": "Travel",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-11",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-10",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -73.27,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-09",
+   "description": "SAMPLE GROCER #001",
+   "amount": -100.97,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-09",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-08",
+   "description": "PRETEND PHARMACY",
+   "amount": -20.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-08",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -9.47,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-07",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-05",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -117.54,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-05",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -92.6,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-05",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -16.61,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-05",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3885.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-03-01",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -50.1,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-27",
+   "description": "DEMO TACO STAND",
+   "amount": -61.05,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-27",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -133.11,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-26",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -44.09,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-25",
+   "description": "DEMO FRESH MARKET",
+   "amount": -82.72,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-25",
+   "description": "DEMO BOOKSELLER",
+   "amount": -64.94,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-24",
+   "description": "DEMO FRESH MARKET",
+   "amount": -93.88,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-24",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -24.47,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-22",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -75.77,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-21",
+   "description": "SAMPLE GROCER #001",
+   "amount": -131.24,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-21",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -134.39,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-21",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-20",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -66.91,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-19",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -59.08,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-19",
+   "description": "SAMPLE AUTO CARE",
+   "amount": -81.68,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-18",
+   "description": "DEMO TACO STAND",
+   "amount": -54.89,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-18",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -56.47,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-18",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -64.05,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-16",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -144.71,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-16",
+   "description": "PRETEND PET SUPPLY",
+   "amount": -87.71,
+   "category": "Pets",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-16",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -49.34,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-15",
+   "description": "DEMO FRESH MARKET",
+   "amount": -159.83,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-15",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-14",
+   "description": "DEMO FRESH MARKET",
+   "amount": -145.56,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-13",
+   "description": "DEMO FRESH MARKET",
+   "amount": -112.58,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-12",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-11",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -108.6,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-11",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -55.35,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-11",
+   "description": "DEMO TACO STAND",
+   "amount": -54.69,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-11",
+   "description": "DEMO BOOKSELLER",
+   "amount": -59.29,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-10",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -151.9,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-10",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-10",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-09",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -135.11,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-09",
+   "description": "EXAMPLE GAME SHOP",
+   "amount": -30.46,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-09",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-08",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -25.23,
+   "category": "Kids",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-07",
+   "description": "PRETEND PHARMACY",
+   "amount": -80.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3885.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-03",
+   "description": "FICTIONAL FIBER INTERNET",
+   "amount": -143.87,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-03",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -62.58,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-02-02",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -48.21,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-31",
+   "description": "SAMPLE POWER & LIGHT",
+   "amount": -107.93,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-30",
+   "description": "SAMPLE GROCER #001",
+   "amount": -139.54,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-30",
+   "description": "DEMO TACO STAND",
+   "amount": -62.82,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-30",
+   "description": "SAMPLE MUSIC CO",
+   "amount": -10.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-29",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -47.46,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-29",
+   "description": "EXAMPLE KIDS CLOTHING",
+   "amount": -72.32,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-29",
+   "description": "DEMO GYM CLUB",
+   "amount": -35.0,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-28",
+   "description": "DEMO MARKETPLACE ORDER",
+   "amount": -126.0,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-25",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -96.85,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-25",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -62.82,
+   "category": "Pets",
+   "group": "Family",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-25",
+   "description": "SAMPLE VET CLINIC",
+   "amount": -87.54,
+   "category": "Pets",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-25",
+   "description": "TRANSFER TO SAVINGS (SAMPLE)",
+   "amount": -300.0,
+   "category": "Emergency Fund",
+   "group": "Savings",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-24",
+   "description": "SAMPLE DENTAL",
+   "amount": -60.0,
+   "category": "Health",
+   "group": "Family",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-23",
+   "description": "EXAMPLE CAFE",
+   "amount": -39.46,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-23",
+   "description": "SAMPLE BISTRO 042",
+   "amount": -95.91,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-23",
+   "description": "SAMPLE TOY SHOP",
+   "amount": -14.26,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-22",
+   "description": "DEMO TRANSIT CARD",
+   "amount": -93.62,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-22",
+   "description": "SAMPLE HOME GOODS",
+   "amount": -90.66,
+   "category": "Shopping",
+   "group": "Shopping",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-21",
+   "description": "DEMO FRESH MARKET",
+   "amount": -152.53,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-17",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -33.55,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-15",
+   "description": "PLACEHOLDER PROPERTY MGMT",
+   "amount": -2200.0,
+   "category": "Housing",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-15",
+   "description": "SAMPLE SCHOOL STORE",
+   "amount": -76.98,
+   "category": "Kids",
+   "group": "Family",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-14",
+   "description": "SAMPLE GROCER #001",
+   "amount": -130.45,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-11",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -92.05,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-11",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -106.34,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-11",
+   "description": "SAMPLE BOWLING",
+   "amount": -68.52,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-11",
+   "description": "EXAMPLE FLOWER CO",
+   "amount": -23.7,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-10",
+   "description": "DEMO STREAMING SVC",
+   "amount": -15.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-09",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -79.48,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-09",
+   "description": "DEMO MOVIE HOUSE",
+   "amount": -72.83,
+   "category": "Entertainment",
+   "group": "Fun",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-08",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -135.8,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-07",
+   "description": "DEMO TACO STAND",
+   "amount": -40.11,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-07",
+   "description": "DEMO BOOKSELLER",
+   "amount": -12.04,
+   "category": "Gifts",
+   "group": "Fun",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-06",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -37.57,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-06",
+   "description": "DEMO WATER DEPT",
+   "amount": -138.94,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-05",
+   "description": "FICTIONAL FUEL STOP",
+   "amount": -112.52,
+   "category": "Transportation",
+   "group": "Transportation",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-05",
+   "description": "EXAMPLE CLINIC PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Dina Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-05",
+   "description": "ACME EMPLOYER PAYROLL (SAMPLE)",
+   "amount": 3475.0,
+   "category": "Justin Income",
+   "group": "Income",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-04",
+   "description": "PRETEND CLOUD STORAGE",
+   "amount": -2.99,
+   "category": "Subscriptions",
+   "group": "Housing & Utilities",
+   "source": "chase",
+   "matched": false,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-02",
+   "description": "EXAMPLE PIZZA CO",
+   "amount": -94.6,
+   "category": "Dining Out",
+   "group": "Food & Dining",
+   "source": "bank",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-01",
+   "description": "EXAMPLE WAREHOUSE CLUB",
+   "amount": -155.17,
+   "category": "Groceries",
+   "group": "Food & Dining",
+   "source": "chase",
+   "matched": true,
+   "memo": ""
+  },
+  {
+   "date": "2026-01-01",
+   "description": "DEMO WATER DEPT",
+   "amount": -171.62,
+   "category": "Utilities",
+   "group": "Housing & Utilities",
+   "source": "bank",
+   "matched": false,
+   "memo": ""
+  }
+ ]
+}

@@ -8,6 +8,10 @@ import {
   isoLocal, todayLocal, stampLocal, uuid, fmtMoney, fmtMoney0, fmtSigned, fmtBytes, fmtMonth,
   fmtDate, fmtDateTime, fmtAgo, escapeHtml as h, safeName, store,
 } from "./js/util.js";
+import {
+  YTD, hasHistory, periodOptions, buildView, kpisHtml, barClass, sortedCategories, categoryRowHtml,
+  donutHtml, splitHtml, trendHtml, projectionsHtml, subsHtml, smallHtml, txRowHtml, filterTxs,
+} from "./js/dashboard.js";
 
 // ---------------------------------------------------------------------------
 // Mode: live (Microsoft Graph) or mock (fictional sample data, no sign-in)
@@ -31,7 +35,13 @@ const state = {
   csvHistory: store.get(K("csvHistory"), []),
   user: store.get("fb.user"),
   refreshing: false,
-  txShowAll: false,
+  history: store.get(K("history")),
+  period: null, // null = current month; "YYYY-MM" or "ytd"
+  view: null,
+  catShowAll: false,
+  txLimit: 30,
+  txCat: "",
+  txQuery: "",
   outbox: [],
   pickedFiles: [],
   reviewing: null,
@@ -155,6 +165,7 @@ async function refresh({ quiet = false } = {}) {
     renderAdd();
   }
   flushOutbox();
+  loadHistory(); // second, bigger file: enables the month picker when it arrives
 }
 
 // ---------------------------------------------------------------------------
@@ -228,15 +239,14 @@ async function updateOutboxUi() {
 // ---------------------------------------------------------------------------
 // HOME
 // ---------------------------------------------------------------------------
-function barClass(pct, over) {
-  return over ? "bar over" : pct >= 0.85 ? "bar warn" : "bar";
-}
-
 function renderHome() {
   const s = state.status;
-  $("home-empty").hidden = !!s;
-  $("home-content").hidden = !s;
-  if (!s) {
+  const hist = hasHistory(state.history) ? state.history : null;
+  const any = !!(s || hist);
+  $("home-empty").hidden = any;
+  $("home-content").hidden = !any;
+  renderPeriodPicker();
+  if (!any) {
     $("home-month").textContent = fmtMonth(todayLocal().slice(0, 7));
     $("home-updated").textContent = "never";
     $("home-empty-detail").textContent = MOCK
@@ -246,41 +256,24 @@ function renderHome() {
         : "Sign in with Microsoft (Settings), then refresh.";
     return;
   }
-  $("home-month").textContent = fmtMonth(s.month);
-  const ageH = (Date.now() - new Date(s.generated_at).getTime()) / 36e5;
+  const v = buildView(state.period, s, hist);
+  state.view = v;
+  $("home-month").textContent = v.label;
+  const gen = s?.generated_at || hist?.generated_at;
+  const ageH = (Date.now() - new Date(gen).getTime()) / 36e5;
   $("home-updated").innerHTML =
-    `${h(fmtDateTime(s.generated_at))} <span class="muted">(${h(fmtAgo(s.generated_at))})</span>` +
+    `${h(fmtDateTime(gen))} <span class="muted">(${h(fmtAgo(gen))})</span>` +
     (ageH > 36 ? ` <strong style="color:var(--warn)">· may be out of date</strong>` : "");
 
-  // KPIs
-  const tb = Number(s.totals?.budget) || 0;
-  const ts = Number(s.totals?.spent) || 0;
-  const spentPct = tb > 0 ? ts / tb : 0;
-  const overall = ts > tb && tb > 0;
-  $("kpi-spent").textContent = fmtMoney0(ts);
-  $("kpi-spent").classList.toggle("over", overall);
-  $("kpi-spent-sub").textContent = `of ${fmtMoney0(tb)} budget`;
-  $("kpi-spent-bar-wrap").className = barClass(spentPct, overall);
-  $("kpi-spent-bar").style.width = `${Math.min(spentPct, 1) * 100}%`;
-  $("kpi-spent-bar-wrap").setAttribute("aria-label", `Spent ${Math.round(spentPct * 100)}% of budget`);
+  $("kpis").innerHTML = kpisHtml(v);
 
-  const ib = Number(s.income?.budget) || 0;
-  const ia = Number(s.income?.actual) || 0;
-  const incPct = ib > 0 ? ia / ib : 0;
-  $("kpi-income").textContent = fmtMoney0(ia);
-  $("kpi-income-sub").textContent = `of ${fmtMoney0(ib)} expected`;
-  $("kpi-income-bar").style.width = `${Math.min(incPct, 1) * 100}%`;
-  $("kpi-income-bar-wrap").setAttribute("aria-label", `Income ${Math.round(incPct * 100)}% of expected`);
-
-  // Bridge status
-  const run = s.last_bridge_run;
+  // Bridge status + pending + unmatched (always about "now", not the selected period)
+  const run = s?.last_bridge_run;
   $("bridge-dot").className = `dot ${run ? (run.ok ? "ok" : "bad") : ""}`;
   $("bridge-at").textContent = run ? `${fmtDateTime(run.at)} · ${run.ok ? "OK" : "Problem"}` : "unknown";
   $("bridge-msg").textContent = run?.message || "";
   renderPendingLine();
-
-  // Phone card entries not yet found on a statement (SPEC "DECISION 2026-12-13")
-  const unmatched = Array.isArray(s.unmatched_card_entries) ? s.unmatched_card_entries : [];
+  const unmatched = Array.isArray(s?.unmatched_card_entries) ? s.unmatched_card_entries : [];
   $("unmatched-section").hidden = unmatched.length === 0;
   $("unmatched-list").innerHTML = unmatched
     .map(
@@ -293,56 +286,111 @@ function renderHome() {
     )
     .join("");
 
-  // Categories sorted by % used
-  const cats = (s.categories || [])
-    .filter((c) => c.type !== "income")
-    .map((c) => {
-      const budget = Number(c.budget) || 0;
-      const spent = Number(c.spent) || 0;
-      const remaining = c.remaining != null ? Number(c.remaining) : budget - spent;
-      const pct = budget > 0 ? spent / budget : spent > 0 ? Infinity : 0;
-      return { ...c, budget, spent, remaining, pct, over: spent - budget > 0.005 };
-    })
-    .sort((a, b) => b.pct - a.pct || b.spent - a.spent);
+  // Budget vs actual
+  const cats = sortedCategories(v);
+  const CAT_LIMIT = 8;
+  const shownCats = state.catShowAll ? cats : cats.slice(0, CAT_LIMIT);
+  $("cat-h").firstChild.textContent = `Budget vs actual `;
+  $("cat-list").innerHTML = shownCats.map(categoryRowHtml).join("") || `<li class="muted small">No categories.</li>`;
+  $("cat-more").hidden = cats.length <= CAT_LIMIT;
+  $("cat-more").textContent = state.catShowAll ? "Show fewer" : `Show all ${cats.length} categories`;
 
-  $("cat-list").innerHTML = cats
-    .map((c) => {
-      const pctText = c.budget > 0 ? `${Math.round(c.pct * 100)}%` : c.spent > 0 ? "No budget" : "—";
-      const right = c.over
-        ? `<span class="over-amt">${fmtMoney(c.spent - c.budget)} over</span>`
-        : `${fmtMoney(c.remaining)} left`;
-      const label = `${c.name}: ${fmtMoney(c.spent)} of ${fmtMoney(c.budget)}, ${pctText} used${c.over ? ", over budget" : ""}`;
-      return `<li class="cat${c.over ? " is-over" : ""}">
-        <div class="cat-top">
-          <span class="cat-name">${h(c.name)}${c.over ? '<span class="over-flag">OVER</span>' : ""}</span>
-          <span class="cat-pct">${h(pctText)}</span>
-        </div>
-        <div class="${barClass(c.pct, c.over)}" role="img" aria-label="${h(label)}"><span style="width:${Math.min(c.pct, 1) * 100}%"></span></div>
-        <div class="cat-sub"><span>${fmtMoney(c.spent)} of ${fmtMoney(c.budget)}</span><span>${right}</span></div>
-      </li>`;
-    })
-    .join("") || `<li class="muted small">No categories.</li>`;
+  // Charts
+  $("donut").innerHTML = donutHtml(v);
+  const split = splitHtml(v, hist?.spending_group_targets);
+  $("split-sec").hidden = !split;
+  $("split").innerHTML = split || "";
+  const trend = trendHtml(hist, v.period, s);
+  $("trend-sec").hidden = !trend;
+  $("trend").innerHTML = trend || "";
+  const proj = hist ? projectionsHtml(hist) : null;
+  $("proj-sec").hidden = !proj;
+  $("proj").innerHTML = proj || "";
+  if (hist) {
+    const sb = subsHtml(hist);
+    const sm = smallHtml(hist);
+    $("subs-sum").textContent = sb.summary;
+    $("subs-list").innerHTML = sb.list;
+    $("small-sum").textContent = sm.summary;
+    $("small-list").innerHTML = sm.list;
+  }
+  $("extras-sec").hidden = !hist;
 
-  // Recent transactions
-  const txs = s.recent_transactions || [];
-  const shown = state.txShowAll ? txs : txs.slice(0, 10);
-  $("tx-list").innerHTML =
-    shown
-      .map(
-        (t) => `<li class="tx">
-        <div class="tx-main"><div class="tx-desc">${h(t.description)}</div>
-        <div class="tx-meta">${h(fmtDate(t.date))} · ${h(t.category || "Uncategorized")}${t.source === "phone" ? " · phone" : ""}${
-          t.matched === true
-            ? `<span class="matched-tag" title="A phone entry matched to this statement transaction"><span aria-hidden="true">&#10003;</span> matched<span class="sr-only"> to a phone entry</span></span>`
-            : ""
-        }</div></div>
-        <span class="amt${t.amount > 0 ? " in" : ""}">${fmtSigned(t.amount)}</span></li>`
-      )
-      .join("") || `<li class="muted small">No recent transactions.</li>`;
-  $("tx-more").hidden = txs.length <= 10;
-  $("tx-more").textContent = state.txShowAll ? "Show fewer" : `Show all ${txs.length}`;
+  renderTransactions();
 }
 
+function renderPeriodPicker() {
+  const sel = $("period-select");
+  const opts = periodOptions(state.history);
+  sel.hidden = opts.length === 0;
+  $("home-month").hidden = opts.length > 0;
+  if (!opts.length) return;
+  const cur = state.period || state.status?.month || state.history.current_month;
+  const html = opts.map((o) => `<option value="${h(o.value)}">${h(o.label)}</option>`).join("");
+  if (sel.dataset.html !== html) {
+    sel.innerHTML = html;
+    sel.dataset.html = html;
+  }
+  sel.value = opts.some((o) => o.value === cur) ? cur : opts[0].value;
+}
+
+function renderTransactions() {
+  const v = state.view;
+  if (!v) return;
+  // Category filter: categories present in this period
+  const catsInPeriod = [...new Set(v.txs.map((t) => t.category).filter(Boolean))].sort();
+  if (state.txCat && !catsInPeriod.includes(state.txCat)) state.txCat = "";
+  $("tx-cat").innerHTML =
+    `<option value="">All categories</option>` + catsInPeriod.map((c) => `<option value="${h(c)}">${h(c)}</option>`).join("");
+  $("tx-cat").value = state.txCat;
+  $("tx-h").textContent = v.txSource === "recent" ? "Recent transactions" : `Transactions · ${v.label}`;
+  const list = filterTxs(v.txs, { category: state.txCat, query: state.txQuery });
+  const out = list.filter((t) => t.amount < 0).reduce((a, t) => a - t.amount, 0);
+  const inn = list.filter((t) => t.amount > 0).reduce((a, t) => a + t.amount, 0);
+  $("tx-summary").textContent = list.length
+    ? `${list.length} transaction${list.length === 1 ? "" : "s"} · ${fmtMoney0(out)} out · ${fmtMoney0(inn)} in` +
+      (v.txSource === "recent" ? " · last 30 days" : "")
+    : "No matching transactions.";
+  $("tx-list").innerHTML = list.slice(0, state.txLimit).map(txRowHtml).join("");
+  $("tx-more").hidden = list.length <= state.txLimit;
+  $("tx-more").textContent = `Show more (${list.length - state.txLimit} left)`;
+}
+
+function openCategory(name) {
+  const v = state.view;
+  const c = v?.categories.find((x) => x.name === name);
+  if (!c) return;
+  const txs = v.txs.filter((t) => t.category === name);
+  $("cd-title").textContent = name;
+  const pctText = c.budget > 0 ? `${Math.round(c.pct * 100)}% used` : "no budget";
+  $("cd-sub").textContent =
+    `${v.label}: ${fmtMoney(c.spent)} of ${fmtMoney(c.budget)} · ${pctText}` +
+    (c.over ? ` · ${fmtMoney(c.spent - c.budget)} over` : "") +
+    (v.txSource === "recent" ? " · transactions: last 30 days only" : "");
+  $("cd-bar").innerHTML = `<div class="${barClass(c.pct, c.over)}" role="img" aria-label="${h(pctText)}"><span style="width:${Math.min(c.pct, 1) * 100}%"></span></div>`;
+  $("cd-list").innerHTML = txs.map(txRowHtml).join("") || `<li class="muted small">No transactions in this period.</li>`;
+  $("cat-dialog").showModal();
+}
+
+async function loadHistory() {
+  if (!isOnline()) return;
+  try {
+    const hist = await drive.readJson("history.json");
+    if (!hist || !Array.isArray(hist.months)) throw new Error("history.json is not in the expected format");
+    state.history = hist;
+    store.set(K("history"), hist);
+  } catch (e) {
+    if (e instanceof NotFoundError) {
+      // Bridge hasn't published history yet: behave as before (picker hidden).
+      state.history = null;
+      state.period = null;
+      store.remove(K("history"));
+    } else {
+      console.warn("history.json not loaded; keeping saved copy", e);
+    }
+  }
+  renderHome();
+}
 function renderPendingLine() {
   const s = state.status;
   const p = s?.pending || {};
@@ -851,7 +899,26 @@ function wirePullToRefresh() {
 function wire() {
   window.addEventListener("hashchange", route);
   $("refresh-btn").addEventListener("click", () => refresh());
-  $("tx-more").addEventListener("click", () => { state.txShowAll = !state.txShowAll; renderHome(); });
+  $("tx-more").addEventListener("click", () => { state.txLimit += 50; renderTransactions(); });
+  $("cat-more").addEventListener("click", () => { state.catShowAll = !state.catShowAll; renderHome(); });
+  $("period-select").addEventListener("change", (e) => {
+    const cur = state.status?.month || state.history?.current_month;
+    state.period = e.target.value === cur ? null : e.target.value;
+    state.txLimit = 30;
+    renderHome();
+  });
+  $("cat-list").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-cat]");
+    if (b) openCategory(b.dataset.cat);
+  });
+  $("cd-close").addEventListener("click", () => $("cat-dialog").close());
+  $("cat-dialog").addEventListener("click", (e) => { if (e.target === $("cat-dialog")) $("cat-dialog").close(); });
+  $("tx-cat").addEventListener("change", (e) => { state.txCat = e.target.value; state.txLimit = 30; renderTransactions(); });
+  let searchTimer;
+  $("tx-search").addEventListener("input", (e) => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => { state.txQuery = e.target.value; state.txLimit = 30; renderTransactions(); }, 150);
+  });
   $("outbox-badge").addEventListener("click", () => {
     location.hash = "#settings";
     setTimeout(() => $("outbox-summary").scrollIntoView({ block: "center" }), 50);
@@ -957,7 +1024,9 @@ function wire() {
   $("mock-reset").addEventListener("click", async () => {
     if (!confirm("Reset the sample data and fake drive?")) return;
     drive.reset();
-    for (const k of ["status", "review", "fetchedAt", "hiddenReviews", "csvHistory"]) store.remove(K(k));
+    for (const k of ["status", "review", "fetchedAt", "hiddenReviews", "csvHistory", "history"]) store.remove(K(k));
+    state.history = null;
+    state.period = null;
     for (const i of await outboxList("mock")) await outboxDelete(i.id);
     state.hidden = {};
     state.csvHistory = [];
@@ -968,8 +1037,10 @@ function wire() {
   });
   $("clear-cache").addEventListener("click", () => {
     if (!confirm("Clear saved budget data on this phone? Items waiting to upload are kept.")) return;
-    for (const k of ["status", "review", "fetchedAt", "csvHistory"]) store.remove(K(k));
+    for (const k of ["status", "review", "fetchedAt", "csvHistory", "history"]) store.remove(K(k));
     state.status = null;
+    state.history = null;
+    state.period = null;
     state.review = null;
     state.csvHistory = [];
     renderHome();

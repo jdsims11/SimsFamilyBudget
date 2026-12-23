@@ -214,6 +214,31 @@ export class MockDrive {
       for (const t of status.recent_transactions) delete t._id;
       return status;
     }
+    if (rel === "history.json") {
+      // Seeded from the fictional mock/history.json; the current month follows the fake
+      // status so a simulated PC sync shows up in month and YTD views too.
+      if (!this._historySeed) {
+        const res = await fetch("mock/history.json", { cache: "no-cache" });
+        if (!res.ok) throw new NotFoundError("history.json");
+        this._historySeed = await res.json();
+      }
+      const hist = structuredClone(this._historySeed);
+      const st = s.status;
+      const cur = hist.months.find((m) => m.month === st.month);
+      if (cur) {
+        cur.income = { ...st.income };
+        cur.totals = { ...st.totals };
+        cur.categories = st.categories.map(({ name, group, type, budget, spent }) => ({ name, group, type, budget, spent }));
+      }
+      const key = (t) => `${t.date}|${String(t.description).toUpperCase()}|${Number(t.amount).toFixed(2)}`;
+      const have = new Set(hist.transactions.map(key));
+      const extra = st.recent_transactions
+        .filter((t) => String(t.date).startsWith(st.month) && !have.has(key(t)))
+        .map(({ _id, ...t }) => ({ group: st.categories.find((c) => c.name === t.category)?.group || "", matched: false, memo: "", ...t }));
+      hist.transactions = [...extra, ...hist.transactions].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      hist.generated_at = st.generated_at;
+      return hist;
+    }
     if (rel === "review_queue.json") {
       const review = structuredClone(s.review);
       for (const i of review.items) delete i._source;

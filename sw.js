@@ -1,6 +1,6 @@
 // Service worker: keeps the app shell available offline.
 // Budget data itself is cached by the app (localStorage); Graph/login calls are never intercepted.
-const VERSION = "fb-v1.1.0";
+const VERSION = "fb-v1.2.0";
 const SHELL = [
   "./",
   "./index.html",
@@ -11,6 +11,7 @@ const SHELL = [
   "./js/drive.js",
   "./js/queue.js",
   "./js/util.js",
+  "./js/dashboard.js",
   "./manifest.webmanifest",
   "./icons/icon.svg",
   "./icons/icon-192.png",

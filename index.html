@@ -37,11 +37,13 @@
   <div id="banner" class="banner" role="status" hidden></div>
 
   <main id="main" tabindex="-1">
-    <!-- 1. HOME / STATUS -->
-    <section id="view-home" class="view" data-title="Budget" aria-labelledby="view-title">
+    <!-- 1. HOME / DASHBOARD -->
+    <section id="view-home" class="view" data-title="Dashboard" aria-labelledby="view-title">
       <div id="ptr" class="ptr" aria-hidden="true"><span class="ptr-spin"></span><span id="ptr-text">Pull to refresh</span></div>
-      <div class="row-between">
-        <div>
+      <div class="dash-head">
+        <div class="dash-period">
+          <label for="period-select" class="sr-only">Show month</label>
+          <select id="period-select" class="period-select" hidden></select>
           <p class="eyebrow" id="home-month">—</p>
           <p class="muted small">Updated <span id="home-updated">never</span></p>
         </div>
@@ -56,20 +58,7 @@
       </div>
 
       <div id="home-content">
-        <div class="kpis">
-          <div class="card kpi">
-            <p class="kpi-label">Spent</p>
-            <p class="kpi-value" id="kpi-spent">—</p>
-            <p class="kpi-sub" id="kpi-spent-sub">of —</p>
-            <div class="bar" role="img" id="kpi-spent-bar-wrap"><span id="kpi-spent-bar"></span></div>
-          </div>
-          <div class="card kpi">
-            <p class="kpi-label">Income</p>
-            <p class="kpi-value" id="kpi-income">—</p>
-            <p class="kpi-sub" id="kpi-income-sub">of —</p>
-            <div class="bar bar-income" role="img" id="kpi-income-bar-wrap"><span id="kpi-income-bar"></span></div>
-          </div>
-        </div>
+        <div class="kpis" id="kpis"></div>
 
         <div class="card status-card">
           <div class="status-line">
@@ -88,15 +77,57 @@
           <ul id="unmatched-list" class="tx-list"></ul>
         </section>
 
-        <h2 class="section-h">Categories <span class="muted small">by % used</span></h2>
-        <ul id="cat-list" class="cat-list"></ul>
+        <section class="dash-sec" aria-labelledby="cat-h">
+          <h2 class="section-h" id="cat-h">Budget vs actual <span class="muted small">by % used · tap for details</span></h2>
+          <ul id="cat-list" class="cat-list"></ul>
+          <button id="cat-more" class="btn btn-ghost btn-block" type="button" hidden>Show all</button>
+        </section>
 
-        <h2 class="section-h">Recent transactions</h2>
-        <ul id="tx-list" class="tx-list"></ul>
-        <button id="tx-more" class="btn btn-ghost btn-block" type="button" hidden>Show all</button>
+        <section class="card dash-sec" id="donut-sec" aria-labelledby="donut-h">
+          <h2 class="card-h" id="donut-h">Where money goes</h2>
+          <div id="donut"></div>
+        </section>
+
+        <section class="card dash-sec" id="split-sec" aria-labelledby="split-h" hidden>
+          <h2 class="card-h" id="split-h">Needs / Wants / Save / Tuition</h2>
+          <div id="split"></div>
+        </section>
+
+        <section class="card dash-sec" id="trend-sec" aria-labelledby="trend-h" hidden>
+          <h2 class="card-h" id="trend-h">Monthly trend</h2>
+          <div id="trend"></div>
+        </section>
+
+        <section class="card dash-sec" id="proj-sec" aria-labelledby="proj-h" hidden>
+          <h2 class="card-h" id="proj-h">Year-end projection</h2>
+          <div id="proj"></div>
+        </section>
+
+        <section class="dash-sec" id="extras-sec" hidden>
+          <details class="card fold" id="subs-fold">
+            <summary><span>Subscriptions</span> <span class="muted small" id="subs-sum"></span></summary>
+            <ul id="subs-list" class="tx-list"></ul>
+          </details>
+          <details class="card fold" id="small-fold">
+            <summary><span>Small charges that add up</span> <span class="muted small" id="small-sum"></span></summary>
+            <ul id="small-list" class="tx-list"></ul>
+          </details>
+        </section>
+
+        <section class="dash-sec" aria-labelledby="tx-h">
+          <h2 class="section-h" id="tx-h">Transactions</h2>
+          <div class="tx-filters">
+            <label class="sr-only" for="tx-cat">Filter by category</label>
+            <select id="tx-cat"></select>
+            <label class="sr-only" for="tx-search">Search transactions</label>
+            <input id="tx-search" type="search" placeholder="Search" autocomplete="off" enterkeyhint="search">
+          </div>
+          <p class="small muted" id="tx-summary"></p>
+          <ul id="tx-list" class="tx-list"></ul>
+          <button id="tx-more" class="btn btn-ghost btn-block" type="button" hidden>Show more</button>
+        </section>
       </div>
     </section>
-
     <!-- 2. ADD -->
     <section id="view-add" class="view" data-title="Add entry" hidden>
       <form id="add-form" class="card form" novalidate>
@@ -233,7 +264,7 @@
   <nav class="tabbar" aria-label="Main">
     <a href="#home" class="tab" data-view="home">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      <span>Status</span>
+      <span>Dashboard</span>
     </a>
     <a href="#add" class="tab" data-view="add">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -260,6 +291,17 @@
     <h2 id="who-title">Who's using this phone?</h2>
     <p class="muted small">Entries you add are tagged with your name. You can change this later in Settings.</p>
     <div class="btn-col" id="who-buttons"></div>
+  </dialog>
+
+  <!-- Category detail (from the dashboard) -->
+  <dialog id="cat-dialog" class="sheet" aria-labelledby="cd-title">
+    <div class="row-between">
+      <h2 id="cd-title">Category</h2>
+      <button type="button" class="btn btn-ghost" id="cd-close">Close</button>
+    </div>
+    <p class="small muted" id="cd-sub"></p>
+    <div id="cd-bar"></div>
+    <ul id="cd-list" class="tx-list"></ul>
   </dialog>
 
   <!-- Review decision -->

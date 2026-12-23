@@ -32,5 +32,5 @@ export const CONFIG = {
   maxCsvBytes: 4 * 1024 * 1024,
 };
 
-export const APP_VERSION = "1.1.0";
+export const APP_VERSION = "1.2.0";
 export const PLACEHOLDER_CLIENT_ID = "YOUR-CLIENT-ID-HERE";
